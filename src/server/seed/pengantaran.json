@@ -1,0 +1,36 @@
+{
+  "jamBuka": "07:00",
+  "jamTutup": "21:00",
+  "ambangGratisOngkir": 150000,
+  "zona": [
+    {
+      "id": "zona-1",
+      "nama": "Zona 1",
+      "ongkir": 5000,
+      "wilayah": [
+        "Perumahan Griya Asri"
+      ]
+    },
+    {
+      "id": "zona-2",
+      "nama": "Zona 2",
+      "ongkir": 8000,
+      "wilayah": [
+        "Kel. Sukamaju"
+      ]
+    },
+    {
+      "id": "zona-3",
+      "nama": "Zona 3",
+      "ongkir": 12000,
+      "wilayah": [
+        "Gang Melati"
+      ]
+    }
+  ],
+  "rekening": {
+    "bank": "BCA",
+    "nomor": "123XXXXXXX",
+    "atasNama": "Toko Kelontong Barokah"
+  }
+}

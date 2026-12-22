@@ -1,0 +1,15 @@
+[
+  {
+    "id": "paket-sembako-hemat",
+    "name": "Paket Sembako Hemat",
+    "price": 85000,
+    "isActive": true,
+    "items": [
+      { "productId": "beras-pandan-wangi", "qty": "3" },
+      { "productId": "gula-pasir", "qty": "0.5" },
+      { "productId": "minyak-goreng-curah", "qty": "1" },
+      { "productId": "telur-ayam", "qty": "5" },
+      { "productId": "mi-instan-goreng", "qty": "2" }
+    ]
+  }
+]

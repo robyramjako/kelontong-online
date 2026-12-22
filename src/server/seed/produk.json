@@ -1,0 +1,18 @@
+[
+  { "id": "gula-pasir", "name": "Gula Pasir", "kategori": "sembako", "unit": "kg", "price": 17500, "qtyStep": "0.5", "stockQty": "12.5", "isActive": true },
+  { "id": "minyak-goreng-curah", "name": "Minyak Goreng Curah", "kategori": "sembako", "unit": "liter", "price": 17000, "qtyStep": "0.5", "stockQty": "18.5", "isActive": true },
+  { "id": "telur-ayam", "name": "Telur Ayam", "kategori": "sembako", "unit": "butir", "price": 2400, "qtyStep": "1", "stockQty": "36", "isActive": true },
+  { "id": "beras-pandan-wangi", "name": "Beras Pandan Wangi", "kategori": "sembako", "unit": "kg", "price": 15000, "qtyStep": "0.5", "stockQty": "25.5", "isActive": true },
+  { "id": "mi-instan-goreng", "name": "Mi Instan Goreng", "kategori": "makanan", "unit": "bungkus", "price": 3500, "qtyStep": "1", "stockQty": "24", "isActive": true },
+  { "id": "teh-celup", "name": "Teh Celup", "kategori": "minuman", "unit": "pcs", "price": 6000, "qtyStep": "1", "stockQty": "0", "isActive": true },
+  { "id": "tepung-terigu", "name": "Tepung Terigu", "kategori": "sembako", "unit": "kg", "price": 12500, "qtyStep": "0.5", "stockQty": "14.5", "isActive": true },
+  { "id": "garam-dapur", "name": "Garam Dapur", "kategori": "sembako", "unit": "bungkus", "price": 4000, "qtyStep": "1", "stockQty": "28", "isActive": true },
+  { "id": "biskuit-kelapa", "name": "Biskuit Kelapa", "kategori": "makanan", "unit": "bungkus", "price": 9000, "qtyStep": "1", "stockQty": "18", "promoPrice": 7500, "promoStartsAt": "2026-12-19T00:00:00+07:00", "promoEndsAt": "2026-12-26T00:00:00+07:00", "isActive": true },
+  { "id": "roti-tawar", "name": "Roti Tawar", "kategori": "makanan", "unit": "bungkus", "price": 17000, "qtyStep": "1", "stockQty": "12", "promoPrice": 14500, "promoStartsAt": "2026-12-19T00:00:00+07:00", "promoEndsAt": "2026-12-26T00:00:00+07:00", "isActive": true },
+  { "id": "kacang-panggang", "name": "Kacang Panggang", "kategori": "makanan", "unit": "bungkus", "price": 8000, "qtyStep": "1", "stockQty": "16", "isActive": true },
+  { "id": "kopi-susu-bubuk", "name": "Kopi Susu Bubuk", "kategori": "minuman", "unit": "bungkus", "price": 2500, "qtyStep": "1", "stockQty": "32", "promoPrice": 2000, "promoStartsAt": "2026-12-19T00:00:00+07:00", "promoEndsAt": "2026-12-26T00:00:00+07:00", "isActive": true },
+  { "id": "susu-uht-cokelat", "name": "Susu UHT Cokelat", "kategori": "minuman", "unit": "pcs", "price": 6500, "qtyStep": "1", "stockQty": "20", "isActive": true },
+  { "id": "air-mineral", "name": "Air Mineral", "kategori": "minuman", "unit": "pcs", "price": 3500, "qtyStep": "1", "stockQty": "36", "isActive": true },
+  { "id": "sabun-cuci-piring", "name": "Sabun Cuci Piring", "kategori": "kebutuhan-rumah", "unit": "pcs", "price": 10500, "qtyStep": "1", "stockQty": "15", "promoPrice": 8500, "promoStartsAt": "2026-12-19T00:00:00+07:00", "promoEndsAt": "2026-12-26T00:00:00+07:00", "isActive": true },
+  { "id": "tisu-dapur", "name": "Tisu Dapur", "kategori": "kebutuhan-rumah", "unit": "pcs", "price": 11000, "qtyStep": "1", "stockQty": "11", "isActive": true }
+]

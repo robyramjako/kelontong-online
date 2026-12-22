@@ -1,0 +1,58 @@
+.halaman-keranjang {
+  flex: 1;
+  padding-block: 0.875rem 2.5rem;
+}
+
+.baris-keranjang {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "produk hapus" "jumlah harga" "galat galat";
+  align-items: center;
+  gap: 0.625rem 0.375rem;
+  padding: 0.6875rem;
+}
+
+.baris-keranjang__produk {
+  grid-area: produk;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.baris-keranjang__produk .ilustrasi-produk {
+  width: 2.5rem;
+  height: 2.5rem;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+
+.baris-keranjang__produk .ilustrasi-produk__latar {
+  width: 1.875rem;
+}
+
+.baris-keranjang__produk .kemasan-produk {
+  scale: 0.43;
+}
+
+.baris-keranjang__hapus { grid-area: hapus; justify-self: end; }
+.baris-keranjang__jumlah { grid-area: jumlah; }
+.baris-keranjang__harga { grid-area: harga; justify-self: end; white-space: nowrap; }
+.baris-keranjang__galat { grid-area: galat; }
+
+@media (min-width: 48rem) {
+  .halaman-keranjang { padding-top: 1.125rem; }
+  .baris-keranjang {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.375rem 0.75rem;
+    padding: 0.75rem;
+  }
+  .baris-keranjang__produk .ilustrasi-produk { width: 3.25rem; height: 3.25rem; }
+  .baris-keranjang__produk .ilustrasi-produk__latar { width: 2.375rem; }
+  .baris-keranjang__produk .kemasan-produk { scale: 0.55; }
+  .baris-keranjang__jumlah { margin-inline-start: 4rem; }
+}
+
+@media (max-width: 27rem) {
+  .baris-keranjang { grid-template-areas: "produk hapus" "jumlah jumlah" "harga harga" "galat galat"; }
+  .baris-keranjang__harga { font-size: 1rem; white-space: normal; }
+}

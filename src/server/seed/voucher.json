@@ -1,0 +1,4 @@
+[
+  { "kode": "HEMAT10", "jenis": "persen", "nilai": 10, "minimum": 75000, "kuota": 100, "mulai": "2026-01-01T00:00:00+07:00", "akhir": "2028-01-01T00:00:00+07:00", "aktif": true },
+  { "kode": "HEMATLAMA", "jenis": "nominal", "nilai": 5000, "minimum": 0, "kuota": 100, "mulai": "2024-01-01T00:00:00+07:00", "akhir": "2025-01-01T00:00:00+07:00", "aktif": true }
+]
