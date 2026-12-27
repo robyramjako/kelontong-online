@@ -22,7 +22,7 @@ export default async function HalamanKatalog({ searchParams }: PageProps<"/">) {
     <Katalog
       qAwal={nilaiPertama(parameter.q)}
       kategoriAwal={nilaiPertama(parameter.kategori).trim().toLowerCase()}
-      demoGalat={nilaiPertama(parameter.demo) === "galat"}
+      demoGalat={process.env.NODE_ENV === "development" && nilaiPertama(parameter.demo) === "galat"}
     />
   );
 }

@@ -1,7 +1,10 @@
+import { batasiApi } from "@/server/batas-laju";
 import { connection } from "next/server";
 import { bacaPengantaran } from "@/server/pengaturan-toko";
 
-export async function GET() {
+export async function GET(request: Request) {
+  const ditolak = await batasiApi(request, "toko");
+  if (ditolak) return ditolak;
   await connection();
   const headers = { "Cache-Control": "no-store" };
   try {

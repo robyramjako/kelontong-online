@@ -1,3 +1,4 @@
+import { batasiApi } from "@/server/batas-laju";
 import { bacaJson } from "@/server/baca-json";
 import { bolehMutasiDariAsal } from "@/server/asal-permintaan";
 import { ambilPembeli } from "@/server/akun-pembeli";
@@ -14,7 +15,9 @@ function balas(data: unknown, status = 200) {
   return Response.json(data, { status, headers: tanpaCache });
 }
 
-export async function GET(_request: Request, { params }: RouteContext<"/api/pesanan/[token]">) {
+export async function GET(request: Request, { params }: RouteContext<"/api/pesanan/[token]">) {
+  const ditolak = await batasiApi(request, "status");
+  if (ditolak) return ditolak;
   try {
     const { token } = await params;
     const pesanan = await statusPesanan(token, (await ambilPembeli())?.firebaseUid);

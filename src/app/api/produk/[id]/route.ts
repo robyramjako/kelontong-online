@@ -1,8 +1,11 @@
+import { batasiApi } from "@/server/batas-laju";
 import { cariProduk } from "@/server/produk";
 
 const headers = { "Cache-Control": "no-store" };
 
-export async function GET(_request: Request, context: RouteContext<"/api/produk/[id]">) {
+export async function GET(request: Request, context: RouteContext<"/api/produk/[id]">) {
+  const ditolak = await batasiApi(request, "produk");
+  if (ditolak) return ditolak;
   const { id } = await context.params;
 
   try {

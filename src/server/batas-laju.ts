@@ -35,3 +35,33 @@ export async function batasi(nilai: string, batas: number, durasiMs: number) {
 export async function hapusUpaya(nilai: string) {
   await bukaDatabase().delete(rateLimits).where(eq(rateLimits.key, kunci(nilai)));
 }
+
+// Per IP per menit. Daftar dan detail produk berbagi kuota katalog.
+const batasApi = {
+  produk: 120,
+  keranjang: 120,
+  ringkasan: 60,
+  toko: 60,
+  status: 60,
+  riwayat: 30,
+};
+
+export async function batasiApi(request: Request, jenis: keyof typeof batasApi) {
+  const kunciApi = jenis + ":ip:" + sumberPermintaan(request.headers);
+  let status: 429 | 503;
+  try {
+    if (await batasi(kunciApi, batasApi[jenis], 60_000)) return null;
+    status = 429;
+  } catch {
+    status = 503;
+  }
+  const pesan = status === 429
+    ? "Terlalu banyak permintaan. Tunggu satu menit lalu coba lagi."
+    : "Layanan belum tersedia. Coba lagi nanti.";
+  const data = jenis === "ringkasan" ? { galat: { umum: pesan } }
+    : jenis === "produk" || jenis === "keranjang" ? { message: pesan } : { pesan };
+  return Response.json(data, {
+    status,
+    headers: { "Retry-After": "60", "Cache-Control": "private, no-store" },
+  });
+}

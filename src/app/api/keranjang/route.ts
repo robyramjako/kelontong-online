@@ -1,3 +1,4 @@
+import { batasiApi } from "@/server/batas-laju";
 import { bacaJson } from "@/server/baca-json";
 import { ringkasKeranjang } from "@/server/keranjang";
 import { keRibuan } from "@/lib/produk";
@@ -14,6 +15,8 @@ function formatTidakValid() {
 }
 
 export async function POST(request: Request) {
+  const ditolak = await batasiApi(request, "keranjang");
+  if (ditolak) return ditolak;
   const data: unknown = await bacaJson(request);
   if (!data || typeof data !== "object" || !("items" in data) || !Array.isArray(data.items) || data.items.length > 500) {
     return formatTidakValid();
